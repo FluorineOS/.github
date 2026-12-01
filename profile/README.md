@@ -19,15 +19,15 @@ is native Hyprland 0.55 Lua, and installation is handled offline by Calamares.
 | --- | --- |
 | Latest release | [FluorineOS/fluorine Releases][releases] |
 | Main repository | [FluorineOS/fluorine][main] |
-| Image name | `FluorineOS-0.2.0-amd64.iso` |
-| Checksum | `FluorineOS-0.2.0-amd64.iso.sha256` |
-| Image size | `1390624768` bytes (1.30 GiB) |
-| SHA-256 | `9b8c045e0a5d27cfd7d148a5ca720d7e59533c6eaa9d0b51f93ae3abd7fed780` |
+| Image name | `FluorineOS-0.3.0-amd64.iso` |
+| Checksum | `FluorineOS-0.3.0-amd64.iso.sha256` |
+| Image size | `1763039232` bytes (1.64 GiB) |
+| SHA-256 | `f6668c7f866b2ca14e86114dc0ef1c8e6b405fd63fd65460fde2ea8997ba7c` |
 
 Download the image and its checksum, then verify before writing it to removable media:
 
 ```sh
-sha256sum -c FluorineOS-0.2.0-amd64.iso.sha256
+sha256sum -c FluorineOS-0.3.0-amd64.iso.sha256
 ```
 
 ## Repositories
