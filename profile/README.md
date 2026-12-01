@@ -4,10 +4,8 @@
 
 ![FluorineOS wordmark](https://raw.githubusercontent.com/FluorineOS/.github/main/profile/fluorine-banner.png)
 
-FluorineOS is a minimalist Debian 13 workstation distribution built around the Hyprland
-Wayland compositor. The interface uses a pure AMOLED black canvas (`#000000`) with a single
-reactive lime accent (`#B4F03A`) and hairline borders (`#1C2229`). Compositor configuration
-is native Hyprland 0.55 Lua, and installation is handled offline by Calamares.
+FluorineOS is a Debian 13 workstation distribution with the Hyprland 0.55 Wayland compositor
+and an offline Calamares installer.
 
 [Website][website] | [Latest Release][releases] | [Main Repository][main] | [APT Repository][apt] | [Issues][issues]
 
