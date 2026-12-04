@@ -20,7 +20,7 @@ and an offline Calamares installer.
 | Image name | `FluorineOS-0.3.0-amd64.iso` |
 | Checksum | `FluorineOS-0.3.0-amd64.iso.sha256` |
 | Image size | `1763039232` bytes (1.64 GiB) |
-| SHA-256 | `f6668c7f866b2ca14e86114dc0ef1c8e6b405fd63fd65460fde2ea8997ba7c` |
+| SHA-256 | `f6668c7f866b2cafa14e86114dc0ef1c8e6b405fd63fd65460fde2ea8997ba7c` |
 
 Download the image and its checksum, then verify before writing it to removable media:
 
